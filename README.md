@@ -1,2 +1,2 @@
-# NAND2Tertis_Projects
+# NAND2Tetris_Projects
 My solutions to the NAND2Tetris projects — building a computer from the ground up, from NAND gates to Tetris.
